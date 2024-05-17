@@ -79,7 +79,5 @@ Elsősorban körmatricákhoz, de egyébbel is működik. Kör alakúra vágja a 
 *(A `misc/circleStickerMask.png`-t tölti be, ha nagyon akarod, ki lehet cserélni a maszkot másra, de a működése nem garantált.)*
 
 ### Infópult
-Mielőtt leokézod, ide kiszámol néhány részletet. Egyszer azért érdemes átfutni.
-
-# GYIK
-TODO
+Mielőtt leokézod, ide kiszámol néhány részletet. Egyszer azért érdemes átfutni. 
+A maximum megengedett magasság 10 méter. (A Photoshop valószínűleg előbb fogja amúgy is feladni, minthogy egy ilyet generálj :P)
