@@ -35,7 +35,15 @@ A dokumentum $2 * margó$ -val keskenyebb lesz.
 Előbeállítások:
 - **A0-A7**: szabványos méretek
 - **Nagyplakát**: itt sok dolgunk nincs
-- **Körmatrica**: 7 cm vágóforma + 2 mm ráhagyás, beállítja magának a körmaszkot
+- **Körmatrica**: 
+    - 70 mm átmérőjű vágóforma + 2 mm ráhagyás, beállítja magának a körmaszkot
+> [!TIP]
+> A legjobb eredményhez érdemes a [matrica sablont](https://github.com/Gilgames32/kbpr-ps/tree/main/psd_templates/sticker) használni.
+
+- **Kitűző**: 70 mm széles forma, középső 58 mm hasznos, 53 mm látható elölről
+> [!WARNING]  
+> Kitűzőhöz mindenképpen használd a [kitűző sablont](https://github.com/Gilgames32/kbpr-ps/tree/main/psd_templates/badge), különben a szélei nem fognak látszódni!
+
 - **Egyéb**:
     - itt szabadon garázdálkodhatunk, a kiválasztott fájl (mappa esetén az első fájl) képarányaihoz igazodik, de ha kiveszed a pipát megadhatsz bármit
     - igény szerint a körmaszk is megengedett
