@@ -48,6 +48,13 @@ Előbeállítások:
     - itt szabadon garázdálkodhatunk, a kiválasztott fájl (mappa esetén az első fájl) képarányaihoz igazodik, de ha kiveszed a pipát megadhatsz bármit
     - igény szerint a körmaszk is megengedett
 
+### Felbontás
+A dokumentum felbontása.
+- 300 ppi: alapértelmezés
+- 600 ppi: matricákhoz és kitűzőkhöz
+> [!NOTE]  
+> Az esetek többségében hagyhatod 300 ppi-n. A matricákhoz és a kitűzőkhöz 600-at érdemes, de ezt be is állítja.
+
 ## Mennyiség
 
 ### Mennyiség/szorzó
