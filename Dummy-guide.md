@@ -34,6 +34,14 @@ A dokumentum $2 * margó$ -val keskenyebb lesz.
 > [!NOTE]  
 > Az esetek többségében hagyhatod 5 mm-en. A nagyplakát margó nélküli, de ezt be is állítja magának.
 
+#### Példa:
+<img src="https://github.com/Gilgames32/kbpr-ps/assets/28264530/9f020849-0eb7-4788-9e62-f8e12ef2f1c2" width="512" align="right">
+
+- 10 db A6-os szórólap 
+- 10 mm-es **margó** 
+- 2 mm-es **köz** 
+
+
 ### Papírméret
 Előbeállítások:
 - **A0-A7**: szabványos méretek
