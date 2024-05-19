@@ -27,7 +27,7 @@ Nyit egy [új issue](https://github.com/Gilgames32/kbpr-ps/issues/new)-t.
 ## Papír
 
 ### Papírhenger
-Nyomtatóban lévő papír szélessége milliméterben.
+Nyomtatóban lévő papír szélessége milliméterben. Rá van ragasztva a nyomtatóra, csak le kell olvasni.
 
 ### Margó
 A dokumentum $2 * margó$ -val keskenyebb lesz.
