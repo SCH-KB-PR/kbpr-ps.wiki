@@ -5,6 +5,9 @@
 
 ## Fájl
 
+> [!IMPORTANT]
+> A kiterjesztés, még mindig `.png` vagy `.jpg`! `.pdf` *még* nem lehetséges.
+
 ### Több fájl
 Több fájl mód esetén a mennyiségből szorzó lesz, és a tallózás mappát fog kérni. A mappa minden elemét azonos méretűre fogja nyújtani.
 > [!WARNING]  
