@@ -46,7 +46,7 @@ A dokumentum $2 * margó$ -val keskenyebb lesz.
 ### Papírméret
 Előbeállítások:
 - **A0-A7**: [szabványos méretek](https://www.papersizes.org/a-sizes-in-pixels.htm)
-- **Nagyplakát**: itt sok dolgunk nincs, 1600 mm*914 mm, 1,75:1-es felbontás
+- **Nagyplakát**: itt sok dolgunk nincs, 1600 mm x 914 mm, 1,75:1-es képarány
 - **Körmatrica**: 
     - 70 mm átmérőjű vágóforma + 2 mm ráhagyás, beállítja magának a körmaszkot
 > [!TIP]
