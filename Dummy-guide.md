@@ -68,7 +68,7 @@ A dokumentum felbontása.
 > Az esetek többségében hagyhatod 300 ppi-n. A matricákhoz és a kitűzőkhöz 600-at érdemes, de ezt be is állítja.
 
 > [!IMPORTANT]
-> A script **nem konvertál** ppi-k között. Ajánlott 300 ppi-ben készíteni a képet.
+> A script **nem konvertál** ppi-k között. Ajánlott a `plakát >= 300 ppi`, mert nem lesz elég a pixel szám. [Bővebb olvasmány](https://www.adobe.com/uk/creativecloud/photography/discover/dots-per-inch-dpi-resolution.html) a dologról.
 
 ## Mennyiség
 
