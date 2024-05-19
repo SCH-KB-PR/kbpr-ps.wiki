@@ -67,6 +67,9 @@ A dokumentum felbontása.
 > [!NOTE]  
 > Az esetek többségében hagyhatod 300 ppi-n. A matricákhoz és a kitűzőkhöz 600-at érdemes, de ezt be is állítja.
 
+> [!IMPORTANT]
+> A script **nem konvertál** ppi-k között. Ajánlott 300 ppi-ben készíteni a képet.
+
 ## Mennyiség
 
 ### Mennyiség/szorzó
