@@ -57,7 +57,10 @@ Előbeállítások:
 > Kitűzőhöz mindenképpen használd a [kitűző sablont](https://github.com/Gilgames32/kbpr-ps/tree/main/psd_templates/badge), különben a szélei nem fognak látszódni!
 
 - **Egyéb**:
-    - itt szabadon garázdálkodhatunk, a kiválasztott fájl (mappa esetén az első fájl) képarányaihoz igazodik, de ha kiveszed a pipát megadhatsz bármit
+    - itt szabadon garázdálkodhatunk, a kiválasztott fájl (mappa esetén az első fájl) képarányaihoz igazodik
+    - feloldja az egyéni méret panelt
+        - a pipa állítja, hogy rögzítve legyen-e a képarány
+        - a két szövegdobozban állítható a szélesség (W) és magasság (H) milliméterben
     - igény szerint a körmaszk is megengedett
 
 ### Felbontás
