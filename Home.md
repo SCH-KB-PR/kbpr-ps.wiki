@@ -2,4 +2,4 @@
 
 Erre tovább:
 
-## [Dummy guide](https://github.com/Gilgames32/kbpr-ps/wiki/Dummy-guide)
+## [Photoshop script dummy guide](https://github.com/SCH-KB-PR/kbpr-ps/wiki/Photoshop-script-dummy-guide)
