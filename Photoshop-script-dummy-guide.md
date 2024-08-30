@@ -19,7 +19,7 @@ Csak azokat a képeket tedd a mappába, amik tényleg kellenek.
 Több fájltól függő, de szerintem magától értetődő.
 
 ### Hibajelzés
-Nyit egy [új issue](https://github.com/SCH-KB-PR/kbpr-ps/issues/new)-t.
+Nyit egy [új issue](https://github.com/SCH-KB-PR/kbpr-ps/issues/new/choose)-t.
 
 ### Súgó
 [Rekúrzió.](https://github.com/SCH-KB-PR/kbpr-ps/wiki/Photoshop-script-dummy-guide)
