@@ -19,10 +19,10 @@ Csak azokat a képeket tedd a mappába, amik tényleg kellenek.
 Több fájltól függő, de szerintem magától értetődő.
 
 ### Hibajelzés
-Nyit egy [új issue](https://github.com/Gilgames32/kbpr-ps/issues/new)-t.
+Nyit egy [új issue](https://github.com/SCH-KB-PR/kbpr-ps/issues/new)-t.
 
 ### Súgó
-[Rekúrzió.](https://github.com/Gilgames32/kbpr-ps/wiki/Dummy-guide)
+[Rekúrzió.](https://github.com/SCH-KB-PR/kbpr-ps/wiki/Photoshop-script-dummy-guide)
 
 ## Papír
 
@@ -35,9 +35,9 @@ A dokumentum $2 * margó$ -val keskenyebb lesz.
 > Az esetek többségében hagyhatod 5 mm-en. A nagyplakát margó nélküli, de ezt be is állítja magának.
 
 #### Példa:
-<img src="https://github.com/Gilgames32/kbpr-ps/assets/28264530/9f020849-0eb7-4788-9e62-f8e12ef2f1c2" width="512" align="right">
+<img src="https://github.com/SCH-KB-PR/kbpr-ps/assets/28264530/9f020849-0eb7-4788-9e62-f8e12ef2f1c2" width="512" align="right">
 
-- [Rendes formátum](https://github.com/Gilgames32/kbpr-ps/assets/28264530/9f020849-0eb7-4788-9e62-f8e12ef2f1c2)
+- [Rendes formátum](https://github.com/SCH-KB-PR/kbpr-ps/assets/28264530/9f020849-0eb7-4788-9e62-f8e12ef2f1c2)
 - 10 db A6-os szórólap 
 - 10 mm-es **margó** 
 - 2 mm-es **köz** 
@@ -50,11 +50,11 @@ Előbeállítások:
 - **Körmatrica**: 
     - 70 mm átmérőjű vágóforma + 2 mm ráhagyás, beállítja magának a körmaszkot
 > [!TIP]
-> A legjobb eredményhez érdemes a [matrica sablont](https://github.com/Gilgames32/kbpr-ps/tree/main/psd_templates/sticker) használni.
+> A legjobb eredményhez érdemes a [matrica sablont](https://github.com/SCH-KB-PR/kbpr-ps/tree/main/psd_templates/sticker) használni.
 
 - **Kitűző**: 70 mm széles forma, középső 58 mm hasznos, 53 mm látható elölről
 > [!WARNING]  
-> Kitűzőhöz mindenképpen használd a [kitűző sablont](https://github.com/Gilgames32/kbpr-ps/tree/main/psd_templates/badge), különben a szélei nem fognak látszódni!
+> Kitűzőhöz mindenképpen használd a [kitűző sablont](https://github.com/SCH-KB-PR/kbpr-ps/tree/main/psd_templates/badge), különben a szélei nem fognak látszódni!
 
 - **Egyéb**:
     - itt szabadon garázdálkodhatunk, a kiválasztott fájl (mappa esetén az első fájl) képarányaihoz igazodik
